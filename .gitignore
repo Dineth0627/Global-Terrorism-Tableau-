@@ -1,0 +1,12 @@
+# Large data files (exceed GitHub 100MB limit)
+globalterrorismdb_0522dist.xlsx
+GTD_Cleaned_For_Tableau.csv
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Tableau temp files
+*.twbr
+*.hyper
+*.tde
+~$*
